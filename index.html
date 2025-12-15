@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohan Vighnai Rohit Reddy Goluguri | Business Development & Data Analyst</title>
+  <meta name="description" content="Portfolio of Mohan Vighnai Rohit Reddy Goluguri - Business Development and Data Analyst. ROI modeling, pricing strategy, market sizing, SQL, Python, dashboards." />
+  <style>
+    :root{
+      --bg: #0b1020;
+      --panel: rgba(255,255,255,0.06);
+      --panel2: rgba(255,255,255,0.09);
+      --text: rgba(255,255,255,0.92);
+      --muted: rgba(255,255,255,0.7);
+      --subtle: rgba(255,255,255,0.55);
+      --border: rgba(255,255,255,0.14);
+      --shadow: 0 10px 30px rgba(0,0,0,0.35);
+      --radius: 18px;
+      --max: 1100px;
+      --accent: #7dd3fc; /* light sky */
+      --accent2: #a78bfa; /* purple */
+      --good: #34d399;
+      --warn: #fbbf24;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      color: var(--text);
+      background:
+        radial-gradient(1200px 700px at 15% 10%, rgba(125,211,252,0.25), transparent 60%),
+        radial-gradient(1000px 650px at 85% 15%, rgba(167,139,250,0.25), transparent 60%),
+        radial-gradient(900px 650px at 50% 100%, rgba(52,211,153,0.14), transparent 55%),
+        linear-gradient(180deg, #060817 0%, var(--bg) 55%, #050716 100%);
+      overflow-x:hidden;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width: var(--max); margin:0 auto; padding: 26px 18px 70px;}
+    .nav{
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(10px);
+      background: rgba(5,7,22,0.55);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 14px 18px;
+      display:flex; align-items:center; justify-content:space-between;
+      gap: 16px;
+    }
+    .brand{display:flex; flex-direction:column; line-height:1.1}
+    .brand strong{font-size: 14px; letter-spacing:0.2px}
+    .brand span{font-size:12px; color: var(--muted)}
+    .links{display:flex; gap: 10px; flex-wrap:wrap; justify-content:flex-end}
+    .pill{
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.04);
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .pill:hover{transform: translateY(-1px); background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.22); color: var(--text)}
+    .hero-card{
+        display: grid;
+        grid-template-columns: 1.25fr 0.75fr; /* text | image */
+        gap: 18px;
+        align-items: center;
+    }
+
+    @media (max-width: 860px){
+        .hero-card{ grid-template-columns: 1fr; }
+    }
+
+    .hero-image{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .hero-image img{
+        width: 100%;
+        max-width: 320px;    
+        aspect-ratio: 1 / 1;  
+        object-fit: cover;
+        border-radius: 18px;
+        border: 1px solid rgba(255,255,255,0.14);
+        background: rgba(255,255,255,0.04);
+        box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+    @media (max-width: 860px){
+      .hero{grid-template-columns: 1fr; }
+    }
+    .card{
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      padding: 18px;
+    }
+    .headline{
+      display:flex; flex-direction:column; gap: 10px;
+    }
+    h1{
+      margin:0;
+      font-size: 34px;
+      letter-spacing: -0.6px;
+    }
+    .tagline{
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.5;
+      max-width: 64ch;
+    }
+    .cta-row{
+      display:flex; gap: 10px; flex-wrap:wrap;
+      margin-top: 10px;
+    }
+    .btn{
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.18);
+      background: rgba(255,255,255,0.06);
+      color: var(--text);
+      font-size: 14px;
+      cursor:pointer;
+      display:inline-flex; align-items:center; gap:10px;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+    .btn:hover{transform: translateY(-1px); background: rgba(255,255,255,0.09); border-color: rgba(255,255,255,0.28)}
+    .btn.primary{
+      background: linear-gradient(135deg, rgba(125,211,252,0.22), rgba(167,139,250,0.18));
+      border-color: rgba(125,211,252,0.35);
+    }
+    .btn.primary:hover{border-color: rgba(125,211,252,0.55)}
+    .mini{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      height: 100%;
+    }
+    .stat{
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.14);
+    }
+    .stat b{display:block; font-size: 18px; margin-bottom:4px}
+    .stat span{color: var(--muted); font-size: 13px; line-height:1.4}
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .col-7{grid-column: span 7;}
+    .col-5{grid-column: span 5;}
+    .col-6{grid-column: span 6;}
+    .col-4{grid-column: span 4;}
+    .col-12{grid-column: span 12;}
+    @media (max-width: 860px){
+      .col-7,.col-5,.col-6,.col-4{grid-column: span 12;}
+    }
+    h2{
+      margin: 0 0 10px 0;
+      font-size: 18px;
+      letter-spacing: -0.3px;
+    }
+    .muted{color: var(--muted)}
+    .list{margin:0; padding-left: 18px; color: var(--muted); line-height:1.6}
+    .chips{display:flex; flex-wrap:wrap; gap:8px}
+    .chip{
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.04);
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .project{
+      padding: 16px;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.05);
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+    .project:hover{transform: translateY(-2px); background: rgba(255,255,255,0.07); border-color: rgba(255,255,255,0.22)}
+    .proj-top{display:flex; justify-content:space-between; gap: 12px; align-items:flex-start}
+    .proj-title{font-weight: 700}
+    .badge{
+      font-size: 12px;
+      color: rgba(255,255,255,0.9);
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(0,0,0,0.18);
+      white-space:nowrap;
+    }
+    .badge.good{border-color: rgba(52,211,153,0.35); background: rgba(52,211,153,0.12)}
+    .badge.warn{border-color: rgba(251,191,36,0.35); background: rgba(251,191,36,0.12)}
+    .proj-desc{color: var(--muted); line-height: 1.5; font-size: 13.5px}
+    .proj-links{display:flex; gap:10px; flex-wrap:wrap}
+    .proj-links a{
+      font-size: 13px;
+      color: var(--text);
+      opacity: 0.9;
+      padding: 8px 10px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.04);
+    }
+    .proj-links a:hover{opacity:1; border-color: rgba(255,255,255,0.24); background: rgba(255,255,255,0.07)}
+    .footer{
+      margin-top: 22px;
+      color: var(--subtle);
+      font-size: 13px;
+      display:flex;
+      justify-content:space-between;
+      gap: 12px;
+      flex-wrap:wrap;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 18px;
+    }
+    .kbd{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 12px;
+      padding: 3px 7px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(255,255,255,0.04);
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <strong>Mohan Vighnai Rohit Reddy Goluguri</strong>
+        <span>Business Development & Data Analyst · Fairfax, VA</span>
+      </div>
+      <nav class="links" aria-label="Primary">
+        <a class="pill" href="#projects">Projects</a>
+        <a class="pill" href="#skills">Skills</a>
+        <a class="pill" href="#experience">Experience</a>
+        <a class="pill" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <!-- <section class="hero" id="top">
+      <div class="card headline">
+        <h1>Business Development & Data Analyst</h1>
+        <div class="tagline">
+            I turn data into decisions. Through hands-on projects and applied analytics work, 
+            I’ve developed a strong foundation in market analysis, pricing strategy, and ROI 
+            modeling, supported by Excel, SQL, Python, and dashboarding tools. I’m driven by 
+            building analytical frameworks that help teams understand value, prioritize 
+            opportunities, and communicate impact clearly across technical and business audiences.
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://www.linkedin.com/in/mohan-vighnai-rohit-reddy-goluguri-a02260245/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn" href="https://github.com/RohitReddy7899" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" href="mailto:mgolugur@gmu.edu">Email</a>
+          <a class="btn" href="MohanVighnai_goluguri_resume.pdf" target="_blank" rel="noreferrer">My Resume</a>
+        </div>
+      </div>
+
+      <!-- <div class="card mini">
+        <div class="stat">
+          <b>ROI & Pricing</b>
+          <span>Cost–benefit models, payback, sensitivity analysis, tiered pricing simulations.</span>
+        </div>
+        <div class="stat">
+          <b>Market Research</b>
+          <span>TAM/SAM/SOM, segmentation, competitive benchmarking, customer profiles.</span>
+        </div>
+        <div class="stat">
+          <b>Data Analytics</b>
+          <span>SQL queries, Python (pandas), dashboards (Tableau/Power BI), ETL basics.</span>
+        </div> -->
+      <!-- </div> --> 
+    <!-- </section> -->
+    <section class="hero" id="top">
+        <div class="card hero-card">
+          
+          <!-- LEFT: intro text -->
+          <div class="headline">
+            <h1>Business Development &amp; Data Analyst</h1>
+      
+            <div class="tagline">
+              I turn data into decisions. Through hands-on projects and applied analytics work,
+              I’ve developed a strong foundation in market analysis, pricing strategy, and ROI
+              modeling, supported by Excel, SQL, Python, and dashboarding tools. I’m driven by
+              building analytical frameworks that help teams understand value, prioritize
+              opportunities, and communicate impact clearly across technical and business audiences.
+            </div>
+      
+            <div class="cta-row">
+              <a class="btn primary" href="https://www.linkedin.com/in/mohan-vighnai-rohit-reddy-goluguri-a02260245/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a class="btn" href="https://github.com/RohitReddy7899" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="btn" href="mailto:mgolugur@gmu.edu">Email</a>
+              <a class="btn" href="MohanVighnai_goluguri_resume.pdf" target="_blank" rel="noreferrer">My Resume</a>
+            </div>
+          </div>
+      
+          <!-- RIGHT: image -->
+          <div class="hero-image">
+            <!-- Put your image file in the same folder as index.html -->
+            <img src="me.png" alt="Mohan Vighnai Rohit Reddy Goluguri">
+          </div>
+      
+        </div>
+      </section>
+
+    <!-- GRID -->
+    <section class="grid">
+      <!-- Projects -->
+      <div class="card col-12" id="projects">
+        <h2>Featured Projects</h2>
+        <!-- <p class="muted" style="margin-top:0">
+          Replace the links with your GitHub repos / files. Keep 3–5 strong projects max.
+        </p> -->
+
+        <div class="grid" style="margin-top: 10px;">
+          <div class="project col-6">
+            <div class="proj-top">
+              <div class="proj-title">Customer Cost–Benefit & ROI Calculator (Industrial Equipment)</div>
+              <span class="badge good">Flagship</span>
+            </div>
+            <div class="proj-desc">
+              Built an Excel model comparing manual operations vs automation using CapEx/OpEx, labor savings,
+              downtime reduction, and defect costs. Includes payback + sensitivity analysis for decision-makers.
+            </div>
+            <div class="chips">
+              <span class="chip">Excel</span><span class="chip">Financial Modeling</span><span class="chip">ROI</span><span class="chip">Sensitivity</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/YOUR-GITHUB/roi-cost-benefit-calculator" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a href="#" target="_blank" rel="noreferrer">Excel / Screenshots</a>
+              <a href="#" target="_blank" rel="noreferrer">1-page Summary</a>
+            </div>
+          </div>
+
+          <div class="project col-6">
+            <div class="proj-top">
+              <div class="proj-title">Market Sizing (TAM/SAM/SOM) + Pricing Strategy Simulator</div>
+              <span class="badge warn">BD/Strategy</span>
+            </div>
+            <div class="proj-desc">
+              Developed market sizing, segmentation, and competitive benchmarking to identify top customer segments.
+              Built tiered pricing strategy (Basic/Pro/Enterprise) with adoption vs margin trade-offs.
+            </div>
+            <div class="chips">
+              <span class="chip">Excel</span><span class="chip">PowerPoint</span><span class="chip">TAM/SAM/SOM</span><span class="chip">Pricing</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/YOUR-GITHUB/market-sizing-pricing" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a href="#" target="_blank" rel="noreferrer">Pricing Model</a>
+              <a href="#" target="_blank" rel="noreferrer">Deck (PDF)</a>
+            </div>
+          </div>
+
+          <div class="project col-6">
+            <div class="proj-top">
+              <div class="proj-title">Motorcycle Parts Sales Analysis (SQL + Python + Dashboard)</div>
+              <span class="badge">Analytics</span>
+            </div>
+            <div class="proj-desc">
+              Cleaned and analyzed multi-warehouse sales data using SQL joins, aggregates, and window functions.
+              Produced KPI reporting and dashboards to support inventory and revenue decisions.
+            </div>
+            <div class="chips">
+              <span class="chip">SQL</span><span class="chip">Python (pandas)</span><span class="chip">Tableau</span><span class="chip">KPIs</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/YOUR-GITHUB/sales-analysis-sql-python" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a href="#" target="_blank" rel="noreferrer">Dashboard Screens</a>
+              <a href="#" target="_blank" rel="noreferrer">SQL Scripts</a>
+            </div>
+          </div>
+
+          <div class="project col-6">
+            <div class="proj-top">
+              <div class="proj-title">Prompt Composer (SWE 632 Final Project)</div>
+              <span class="badge">Product + UX</span>
+            </div>
+            <div class="proj-desc">
+              Implemented a prompt engineering workflow with structured inputs, editable preview, and a prompt library.
+              Demonstrates requirements, iteration, usability testing, and measurable outcomes.
+            </div>
+            <div class="chips">
+              <span class="chip">Python Flask</span><span class="chip">HTML/CSS/JS</span><span class="chip">Usability Testing</span>
+            </div>
+            <div class="proj-links">
+              <a href="https://github.com/RohitReddy7899/Prompt_Generator_final" target="_blank" rel="noreferrer">GitHub Repo</a>
+              <a href="#" target="_blank" rel="noreferrer">Final Report (PDF)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="card col-7" id="skills">
+        <h2>Skills</h2>
+        <div class="chips" style="margin-bottom:10px;">
+          <span class="chip">Excel (ROI, Pivot Tables, Modeling)</span>
+          <span class="chip">SQL (joins, windows, aggregates)</span>
+          <span class="chip">Python (pandas, NumPy)</span>
+          <span class="chip">Tableau</span>
+          <span class="chip">Power BI</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">MongoDB</span>
+          <span class="chip">AWS (S3, EC2, Lambda)</span>
+          <span class="chip">Docker</span>
+          <span class="chip">Git</span>
+        </div>
+        <ul class="list">
+          <li><b>Business Analytics:</b> ROI modeling, cost–benefit analysis, pricing strategy, sensitivity analysis, KPI dashboards.</li>
+          <li><b>Market Research:</b> TAM/SAM/SOM, customer segmentation, competitive benchmarking, market profiling.</li>
+          <li><b>Data:</b> ETL basics, data cleaning (Excel/CSV/DB), SQL reporting, Python analysis pipelines.</li>
+        </ul>
+      </div>
+
+      <!-- Education -->
+      <div class="card col-5">
+        <h2>Education</h2>
+        <p class="muted" style="margin:0 0 10px 0"><b>George Mason University</b> — Fairfax, VA</p>
+        <ul class="list">
+          <li>M.S. Information Systems (Aug 2024 – May 2025)</li>
+          <li>M.S. Data Analytics Engineering (Aug 2023 – May 2024)</li>
+        </ul>
+        <p class="muted" style="margin: 12px 0 6px 0"><b>VIT</b> — B.Tech Computer Science (Aug 2019 – May 2023)</p>
+        <div class="muted" style="font-size: 13px;">Relevant: Database Systems, Big Data, Statistics & Visualization.</div>
+      </div>
+
+      <!-- Experience -->
+      <div class="card col-12" id="experience">
+        <h2>Experience</h2>
+        <div class="project" style="margin-top:10px;">
+          <div class="proj-top">
+            <div class="proj-title">Corizo Technologies — Data Science Intern (Business & Market Analytics)</div>
+            <span class="badge good">Jan 2023 – May 2023</span>
+          </div>
+          <div class="proj-desc">
+            Built market sizing (TAM/SAM/SOM), ROI calculators, and pricing simulations for an industrial automation solution.
+            Translated technical capabilities into customer-facing financial benefits and proposal-ready materials.
+          </div>
+          <ul class="list">
+            <li>Identified a <b>$1.6B</b> serviceable market via segmentation and market sizing.</li>
+            <li>Designed ROI model showing <b>&lt;12-month payback</b> and <b>150–200% first-year ROI</b> in multiple scenarios.</li>
+            <li>Created tiered pricing + sensitivity analysis projecting ~<b>25%</b> improvement in addressable revenue potential.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="card col-12" id="contact">
+        <h2>Contact</h2>
+        <p class="muted" style="margin-top:0">
+          If you’re hiring for Business Development Analytics / Data Analyst roles, I’d love to connect.
+        </p>
+        <div class="cta-row">
+          <a class="btn primary" href="mailto:mgolugur@gmu.edu">mgolugur@gmu.edu</a>
+          <a class="btn" href="tel:+15716042562">+1 (571) 604-2562</a>
+          <a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn" href="https://github.com/YOUR-GITHUB" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div>© <span id="year"></span> Mohan Vighnai Rohit Reddy Goluguri</div>
+      <div class="muted">Built with simple HTML/CSS · Host on GitHub Pages</div>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
